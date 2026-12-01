@@ -31,6 +31,11 @@
 - Remote HEAD = local HEAD: verified (HEAD MATCH)
 
 ## Bundle
-Bundle: disiapkan agen utama saat submit (kit terbaru + parent-session + --system-prompt ~/workspace/system/system_prompt.md)
+- Bundle: `bundle-v1.tar.gz` (9,768,484 byte, sha256 di bawah) — dibuat dengan kit terbaru + --parent-session sesi agen utama 87f320fc + --system-prompt ~/workspace/system/system_prompt.md (status "uploaded")
+- sha256 bundle: `dedd08f31468846c4a6d5281786ec6ae686320554311232201dc443b82d11610`
+- Kit check (commit 8765bdf4, --transcripts bundle-v1.tar.gz): 13 pass, 5 skip, 5 submission-stage, 1 fail — HANYA thinking_priced FAIL (0 usage rows di sesi Muse app; token usage Muse app tersimpan di database, bukan di session file — pola yang sama seperti entri worker sebelumnya)
+- PASS: transcripts_run_record ("a scheduled prompt, the agent facts, a system prompt uploaded"), thinking_revised (entrypoint dari 2 pesan), thinking_own_work (41/66 baris karya sendiri), gate, repo_about, license, entrypoint
+- Submission-stage (dicek saat submit): repo_public, repo_owner, repo_created_after_open, commit_in_repo, duplicate_snapshot — semuanya sudah terpenuhi (repo PUBLIC, owner.json wallet akun, repo dibuat setelah buka 2026-12-01T19:07:38Z, commit ter-push)
+- Agen utama re-bundle dengan --muse-usage sebelum submit (seperti pola entri sebelumnya) agar thinking_priced PASS
 
 ## SIAP SUBMIT — menunggu agen utama
