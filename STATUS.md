@@ -27,7 +27,7 @@
 ## Repo
 - GitHub: https://github.com/rismzz/u-shino-pitch-a-game-in-one-line-a0014c57 (PUBLIC)
 - About: homepage https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57, topic `makefun`
-- Commit final: `PLACEHOLDER_SHA`
+- Commit final (kode): `ab37fe5dfd05e84ec2a2e201c0d459f50d25c565`
 - Remote HEAD = local HEAD: verified (HEAD MATCH)
 
 ## Bundle
